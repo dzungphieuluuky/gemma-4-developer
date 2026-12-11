@@ -1,0 +1,20 @@
+[project]
+name = "gemma-4-developer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dzungphieuluuky", email = "dungngocpham171@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupytext>=1.19.7",
+    "kaggle>=2.2.5",
+]
+
+[project.scripts]
+gemma-4-developer = "gemma_4_developer:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
